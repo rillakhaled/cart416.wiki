@@ -47,14 +47,14 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 * Theory topic: Gamification
 * Introduction to [[Prototype One]]
 
-* *Thomas Vigild's class from Vallekilde Højskol will be with us*
+*Thomas Vigild's class from Vallekilde Højskol will be with us*
 
 ### Session 6: 10th October
 
 * Field trip: [Place des Alts](http://km3.quartierdesspectacles.com/fr/oeuvre/place-des-alts) 
 * Studio time for working on [[Prototype One]]
 
-* *Rilla is away, Enric is in charge*
+*Rilla is away, Enric is in charge*
 
 ### Session 7: 17th October
 * Readings: TBA
