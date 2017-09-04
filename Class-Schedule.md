@@ -11,12 +11,10 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 
 ### Session 2: 12th September
 
-* [Special topic: Using libraries](https://docs.google.com/presentation/d/1hUX0pTUJuNphYYrYo7i-YEwfeqQw4RjiT3uJtAPAZwo/edit?ts=58876fad#slide=id.gd9c453428_0_16)
-* Technical topic: Algorithms
-  * [Chapter 10: Algorithms, *Learning Processing*](http://0-www.sciencedirect.com.mercury.concordia.ca/science/article/pii/B978012394443650010X)
-  * [Chapter 15: Images, *Learning Processing*](http://0-www.sciencedirect.com.mercury.concordia.ca/science/article/pii/B9780123944436500159)
-* Exercise: [[Concept narrowing & clarification]]
-* Heads up about upcoming [[Image processing]] and [[Research evidence & UML diagram]] assignments
+* Process
+* Meet the clients
+* Brainstorming
+
 
 ### Session 3: 19th September
 
