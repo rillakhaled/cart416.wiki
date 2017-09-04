@@ -58,19 +58,32 @@ In a typical week, class sessions will consist of the following:
 * Project work + reporting back (60 mins)
 
 
-### Facilities and costs
-
-Throughout the semester, you will find the Computation Lab (EV 7.760) - run by Sabine Rosenberg (clab.concordia@gmail.com) - to be an invaluable resource.
+### Assessment weights and dates
 
 
-DCART has three other labs that you may choose to use. These are:
+| | Dates| Weight |
+| ------------- |-------------| -----:|
+|**Assignment**| | |
+|Image processing | 24.01 | 2.5% |
+| Random video | 07.02 | 2.5% |
+| Forces | 28.02 | 2.5% |
+| Particle systems | 21.03 | 2.5% |
+| **Project** | | |
+| Concept | 17.01 | 5% |
+| Research evidence + UML diagram | 31.01 | 10% |
+| Prototype 1 + presentation + artist's statement| 07.03 | 15% |
+| Final prototype + presentation + artist's statement| 11.04 | 40% |
+| **Participation** | Throughout | 20% |
 
-* EV 7.765 - Sensor / Surface Lab 
-* EV 7.765 - Visual Communication Lab 
-* EV 6.732 - Documentation Lab 
 
-Note that in order to use any of these labs or the equipment associated with them, you need to have paid your annual fee of $50. Payment is accepted online through the [Concordia Bookstore website] (https://stores.concordia.ca/usage-of-consumable-materials-at-d-cart-labs-and-equipment-borrowing-privileges-from-cda-197b1b.html). See the handout on the Moodle for more information.
+Participation includes: presence, special topic presentation, contribution in class (questions, helping others, class wiki contributions).
 
+
+### Late Policy
+
+For every 24 hours late each component of assessment is, your grade for that component will drop by one grade level. So, if you would have gotten a B+ for a component but handed it in 48 hours late, your grade will be a B-.
+
+If you are faced with circumstances that are reasonably interfering with your ability to complete work on time, let me know, and I will see what we can do. If the reason is medical in nature, I require a doctor’s note (containing the date of the visit, the dates impacted by the medical condition, the M.D.’s name, license/registration number, and contact information). In all cases, you must let me know before the work is due.
 
 ### Academic Integrity 
 
@@ -83,11 +96,18 @@ For further information, please consult:
 
 
 
-### Late Policy
+### Facilities and costs
 
-For every 24 hours late each component of assessment is, your grade for that component will drop by one grade level. So, if you would have gotten a B+ for a component but handed it in 48 hours late, your grade will be a B-.
+Throughout the semester, you will find the Computation Lab (EV 7.760) - run by Sabine Rosenberg (clab.concordia@gmail.com) - to be an invaluable resource.
 
-If you are faced with circumstances that are reasonably interfering with your ability to complete work on time, let me know, and I will see what we can do. If the reason is medical in nature, I require a doctor’s note (containing the date of the visit, the dates impacted by the medical condition, the M.D.’s name, license/registration number, and contact information). In all cases, you must let me know before the work is due.
+
+DCART has three other labs that you may choose to use. These are:
+
+* EV 7.765 - Sensor / Surface Lab 
+* EV 7.765 - Visual Communication Lab 
+* EV 6.732 - Documentation Lab 
+
+Note that in order to use any of these labs or the equipment associated with them, you need to have paid your annual fee of $50. Payment is accepted online through the [Concordia Bookstore website] (https://stores.concordia.ca/usage-of-consumable-materials-at-d-cart-labs-and-equipment-borrowing-privileges-from-cda-197b1b.html). See the handout on the Moodle for more information.
 
 
 ### Emails
