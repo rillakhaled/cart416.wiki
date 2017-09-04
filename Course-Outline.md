@@ -31,3 +31,29 @@ You are expected to:
 * Complete the week’s assigned readings prior to each session.
 * Complete all of the assignments – they are not optional.
 * Hand in work in a timely manner. 
+
+### Course website
+
+The website for CART 416 is this wiki! It will be our primary means of communication. I will post most things here  (including details on lecture schedules, readings, assignments, etc.) and it will be your primary means of submitting assignment work too. I will be posting grades to you via a separate Moodle.
+
+### Texts / reading
+
+There is no single textbook for this course. PDFs of weekly readings will be made available through the class Moodle and Concordia Library’s course reserves system. You are required to compete all of the readings assigned each week before class.  
+
+
+### Learning Activities
+
+In a typical week, class sessions will consist of the following: 
+
+* Topic of the week (60 mins)
+* Design exercise (30 mins)
+* [break]
+* Project work + reporting back (120 mins)
+
+### During weeks in which assignment work is due, class sessions will be:
+
+* Presentations (120 mins)
+* [break]
+* Topic of the week (30 mins)
+* Project work + reporting back (60 mins)
+
