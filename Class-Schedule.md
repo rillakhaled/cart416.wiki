@@ -12,8 +12,8 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 ### Session 2: 12th September
 
 * Readings:
-  * Something on prototyping? A recent Gaver paper?
-  * Winn, Brian. (2007). The Design, Play, and Experience Framework.
+   * Something on prototyping? A recent Gaver paper?
+   * Winn, Brian. (2007). The Design, Play, and Experience Framework.
 * Theory topic: Process
 * Meet the clients
 * Introduction to [[Exploration One]]
@@ -23,12 +23,12 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 ### Session 3: 19th September
 
 * Readings
- * Bogost, Ian. (2007). Chapter 1: Procedural Rhetoric. In Persuasive Games. Read pp. 28 - 64.Pp 1 - 28 are optional.
- * Sicart: Against Procedurality
+  * Bogost, Ian. (2007). Chapter 1: Procedural Rhetoric. In Persuasive Games. Read pp. 28 - 64.Pp 1 - 28 are optional.
+  * Sicart: Against Procedurality
 * Theory topic: Persuasive play
 * Playing
- * Republia Times
- * LayOff
+  * Republia Times
+  * LayOff
 * Studio time for working on [[Exploration One]]
 
 ### Session 4: 26th September
