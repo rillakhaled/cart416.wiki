@@ -12,8 +12,8 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 ### Session 2: 12th September
 
 * Readings:
-   * Something on prototyping? A recent Gaver paper?
-   * Winn, Brian. (2007). The Design, Play, and Experience Framework.
+   * Winograd, Terry. [Reflective Conversation with Materials: An interview with Donald Schon by John Bennett] (http://reserves.concordia.ca/ares/ares.dll/plink?138E9839)
+   * Winn, Brian. (2007). [The Design, Play, and Experience Framework.](http://reserves.concordia.ca/ares/ares.dll/plink?143B5CF0)
 * Theory topic: Process
 * Meet the clients
 * Introduction to [[Exploration One]]
@@ -23,8 +23,8 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 ### Session 3: 19th September
 
 * Readings
-  * Bogost, Ian. (2007). [Chapter 1: Procedural Rhetoric.](http://reserves.concordia.ca/ares/ares.dll/plink?143B436C) In Persuasive Games. Read pp. 28 - 64.Pp 1 - 28 are optional.
-  * Sicart: Against Procedurality
+  * Buchanan, Richard. (1985). [Declaration by Design: Rhetoric, Argument, and Demonstration in Design Practice.](http://0-www.jstor.org.mercury.concordia.ca/stable/1511524)
+  * Bogost, Ian. (2007). [Chapter 1: Procedural Rhetoric.](http://reserves.concordia.ca/ares/ares.dll/plink?143B436C) In Persuasive Games. Read pp. 28 - 64. Pp 1 - 28 are optional.
 * Theory topic: Persuasive play
 * Playing
   * Republia Times
