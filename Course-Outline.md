@@ -63,17 +63,14 @@ In a typical week, class sessions will consist of the following:
 
 | | Dates| Weight |
 | ------------- |-------------| -----:|
-|**Assignment**| | |
-|Image processing | 24.01 | 2.5% |
-| Random video | 07.02 | 2.5% |
-| Forces | 28.02 | 2.5% |
-| Particle systems | 21.03 | 2.5% |
 | **Project** | | |
-| Concept | 17.01 | 5% |
-| Research evidence + UML diagram | 31.01 | 10% |
-| Prototype 1 + presentation + artist's statement| 07.03 | 15% |
-| Final prototype | 11.04 | 30% |
-| Client and project manager assessment | Throughout | 10% |
+| Exploration 1 | 17.01 | 5% |
+| Exploration 2 | 17.01 | 5% |
+| Prototype 1 | 17.01 | 10% |
+| Prototype 2 | 17.01 | 10% |
+| Final prototype | 17.01 | 30% |
+| Report | 17.01 | 10% |
+| Client and project manager assessment | | 10% |
 | **Participation** | Throughout | 20% |
 
 
