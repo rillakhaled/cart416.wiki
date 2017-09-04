@@ -32,7 +32,7 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 * Studio time for working on [[Exploration One]]
 
 ### Session 4: 26th September
-
+* Readings: TBA
 * **Deadline: [[Exploration One]]**
 * Team presentations of [[Exploration One]]
 * Theory topic: Learning and play
@@ -41,8 +41,10 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 
 ### Session 5: 3rd October
 
+* Readings: TBA
 * **Thomas Vigild's class from Vallekilde Højskol will be with us**
 * **Deadline: [[Exploration Two]]**
+* Team presentations of [[Exploration Two]]
 * Theory topic: Gamification
 * Introduction to [[Prototype One]]
 
@@ -54,13 +56,16 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 * Studio time for working on [[Prototype One]]
 
 ### Session 7: 17th October
+* Readings: TBA
 * **Deadline: [[Prototype One]]**
 * Theory topic: Health games
 
 ### Session 8: 24th October
+* Readings: TBA
 * Theory topic: Ethics
 
 ### Session 9: 31st October
+* Readings: TBA
 * Theory topic: UI Design
 
 ### Session 10: 7th November
