@@ -3,7 +3,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 ### Session 1: 5th September
     
 * Class overview
-* Introductions
+* Foundations
 * Tassos Stevens
   * Experimenting with impact: Tassos wants to try out a very simple process for focusing and reflecting on impact together with players, around some very simple games.
   * Scenarios from REMOTE: 
@@ -15,6 +15,9 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 * Meet the clients
 * Brainstorming
 
+Readings:
+* Something on prototyping? A recent Gaver paper?
+* Winn, Brian. (2007). The Design, Play, and Experience Framework.
 
 ### Session 3: 19th September
 
