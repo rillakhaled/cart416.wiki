@@ -80,5 +80,5 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 * **Deadline: Final prototype**
 * Final prototype presentations
 
-### 6th December
+### 5th December
 * **Deadline: Report**
