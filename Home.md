@@ -1,4 +1,4 @@
-# CART 416: Game Studio II // Game Studio Studio
+# CART 416: Game Studio II
 
 ### [[Course Outline]]
 
