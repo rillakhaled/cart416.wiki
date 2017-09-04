@@ -38,7 +38,7 @@ The website for CART 416 is this wiki! It will be our primary means of communica
 
 ### Texts / reading
 
-There is no single textbook for this course. PDFs of weekly readings will be made available through the class Moodle and Concordia Library’s course reserves system. You are required to compete all of the readings assigned each week before class.  
+**There is no single textbook for this course. PDFs of weekly readings will be made available through the class Moodle and Concordia Library’s course reserves system. You are required to compete all of the readings assigned each week before class.**  
 
 
 ### Learning Activities
@@ -71,7 +71,7 @@ In a typical week, class sessions will consist of the following:
 | Final prototype | 28.11 | 30% |
 | Report | 05.12 | 10% |
 | Client and project manager assessment | | 10% |
-| **Participation** | Throughout | 20% |
+| **Participation** | | 20% |
 
 
 Participation includes: seminar, contribution in class, feedback in crits.
@@ -144,4 +144,4 @@ The work does not fulfill the assignment’s requirements.
 
 ### More information
 
-For more information about general class policy in DCART, please refer to the DCART syllabus.
+For more information about general class policy in DCART, please refer to the **DCART syllabus**.
