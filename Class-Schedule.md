@@ -52,6 +52,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Exercise: Make a start on [[Forces]] assignment.
 
 ### Session 7: 17th October
+* **Deadline: Prototype One**
 * Special topic: Unit testing and debugging
 * Technical topic: Oscillation
  * [Chapter 3: Oscillation, *Nature of Code*](http://natureofcode.com/book/chapter-3-oscillation/)
@@ -60,12 +61,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### Session 8: 24th October
 
-* *No special topic*
-* *No technical topic*
-* Prototype 1 individual presentations
-
 ### Session 9: 31st October
-* Remaining prototype 1 presentations
 * Special topic: Software design patterns
 * Special topic: Unit testing and debugging
 * Technical topic: Particle systems
@@ -74,7 +70,8 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Heads up about upcoming [[Particle systems]] assignment.
 
 ### Session 10: 7th November
-* **Deadline: Particle systems exercise**
+
+* **Deadline: Prototype Two**
 * Special topic: Alternative programming paradigms
 * Additional topic: p5.js
 * Technical topic: Genetic Algorithms
