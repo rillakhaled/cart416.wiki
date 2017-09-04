@@ -23,7 +23,7 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 ### Session 3: 19th September
 
 * Readings
-  * Bogost, Ian. (2007). Chapter 1: Procedural Rhetoric. In Persuasive Games. Read pp. 28 - 64.Pp 1 - 28 are optional.
+  * Bogost, Ian. (2007). [Chapter 1: Procedural Rhetoric.](http://reserves.concordia.ca/ares/ares.dll/plink?143B436C) In Persuasive Games. Read pp. 28 - 64.Pp 1 - 28 are optional.
   * Sicart: Against Procedurality
 * Theory topic: Persuasive play
 * Playing
