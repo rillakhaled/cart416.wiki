@@ -9,7 +9,6 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### Session 2: 12th September
 
-* **Deadline: Concepts**
 * [Special topic: Using libraries](https://docs.google.com/presentation/d/1hUX0pTUJuNphYYrYo7i-YEwfeqQw4RjiT3uJtAPAZwo/edit?ts=58876fad#slide=id.gd9c453428_0_16)
 * Technical topic: Algorithms
   * [Chapter 10: Algorithms, *Learning Processing*](http://0-www.sciencedirect.com.mercury.concordia.ca/science/article/pii/B978012394443650010X)
@@ -19,7 +18,6 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### Session 3: 19th September
 
-* **Deadline: Image processing**
 * [Theory topic: Advanced OO](https://github.com/rillakhaled/cart353Hub/blob/master/S3/OO%20lecture.pdf)
 * [Special topic: Unified Modelling Language](https://github.com/jcfmurphy/cart353/tree/master/UMLPresentation)
 * Technical topic: Video manipulation
