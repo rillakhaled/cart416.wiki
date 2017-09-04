@@ -58,30 +58,22 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 * Theory topic: Health games
 
 ### Session 8: 24th October
+* Theory topic: Ethics
 
 ### Session 9: 31st October
-* Special topic: Software design patterns
-* Special topic: Unit testing and debugging
-* Technical topic: Particle systems
- * [Chapter 4: Particle Systems, *Nature of Code*](http://natureofcode.com/book/chapter-4-particle-systems/)
-* Brainstorming: [[What can we use particle systems for?]]
-* Heads up about upcoming [[Particle systems]] assignment.
+* Theory topic: UI Design
 
 ### Session 10: 7th November
 
-* **Deadline: Prototype Two**
-* Special topic: Alternative programming paradigms
-* Additional topic: p5.js
-* Technical topic: Genetic Algorithms
- * [Chapter 9: The Evolution of Code, *Nature of Code*](http://natureofcode.com/book/chapter-9-the-evolution-of-code/)
+* **Deadline: [[Prototype Two]]**
+* Team presentations of [[Prototype Two]]
 
 ### Session 11: 14th November
-* Technical topic: Neural networks
- * [Chapter 10: Neural Networks, *Nature of Code*](http://natureofcode.com/book/chapter-10-neural-networks/)
+* *No theory topic*
+* Project studio time
 
 ### Session 12: 21st November
-* *No special topic*
-* *No technical topic*
+* *No theory topic*
 * Project studio time
 
 ### Session 13: 28th November
