@@ -12,7 +12,7 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 ### Session 2: 12th September
 
 * Readings:
-   * Winograd, Terry. [Reflective Conversation with Materials: An interview with Donald Schon by John Bennett(http://reserves.concordia.ca/ares/ares.dll/plink?138E9839)
+   * Winograd, Terry. [Reflective Conversation with Materials: An interview with Donald Schon by John Bennett](http://reserves.concordia.ca/ares/ares.dll/plink?138E9839)
    * Winn, Brian. (2007). [The Design, Play, and Experience Framework.](http://reserves.concordia.ca/ares/ares.dll/plink?143B5CF0)
 * Theory topic: Process
 * Meet the clients
