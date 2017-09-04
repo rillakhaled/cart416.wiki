@@ -72,11 +72,12 @@ In a typical week, class sessions will consist of the following:
 | Concept | 17.01 | 5% |
 | Research evidence + UML diagram | 31.01 | 10% |
 | Prototype 1 + presentation + artist's statement| 07.03 | 15% |
-| Final prototype + presentation + artist's statement| 11.04 | 40% |
+| Final prototype | 11.04 | 30% |
+| Client and project manager assessment | Throughout | 10% |
 | **Participation** | Throughout | 20% |
 
 
-Participation includes: presence, special topic presentation, contribution in class (questions, helping others, class wiki contributions).
+Participation includes: seminar, contribution in class, feedback in crits.
 
 
 ### Late Policy
