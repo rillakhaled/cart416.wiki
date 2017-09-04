@@ -126,4 +126,4 @@ The work does not fulfill the assignment’s requirements.
 
 ### More information
 
-For more information about general class policy in DCART, please refer to the [[DCART syllabus]].
+For more information about general class policy in DCART, please refer to the DCART syllabus.
