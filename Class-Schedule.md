@@ -3,7 +3,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 ### Session 1: 5th September
     
 * Class overview
-* Foundations
+* Theory topic: Foundations
 * Tassos Stevens
   * Experimenting with impact: Tassos wants to try out a very simple process for focusing and reflecting on impact together with players, around some very simple games.
   * Scenarios from REMOTE: 
@@ -14,45 +14,44 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 * Readings:
   * Something on prototyping? A recent Gaver paper?
   * Winn, Brian. (2007). The Design, Play, and Experience Framework.
-* Process
+* Theory topic: Process
 * Meet the clients
-* Brainstorming
+* Introduction to [[Exploration One]]
+* Exercise: Brainstorming
 
 
 ### Session 3: 19th September
 
-* [Theory topic: Advanced OO](https://github.com/rillakhaled/cart353Hub/blob/master/S3/OO%20lecture.pdf)
-* [Special topic: Unified Modelling Language](https://github.com/jcfmurphy/cart353/tree/master/UMLPresentation)
-* Technical topic: Video manipulation
-  * [Chapter 16: Video, *Learning Processing*](http://0-www.sciencedirect.com.mercury.concordia.ca/science/article/pii/B9780123944436500160)
-* Exercise: working on [[Research evidence & UML diagram]]
+* Readings
+ * Bogost, Ian. (2007). Chapter 1: Procedural Rhetoric. In Persuasive Games. Read pp. 28 - 64.Pp 1 - 28 are optional.
+ * Sicart: Against Procedurality
+* Theory topic: Persuasive play
+* Playing
+ * Republia Times
+ * LayOff
+* Studio time for working on [[Exploration One]]
 
 ### Session 4: 26th September
 
-* **Deadline: Exploration One**
-* Research evidence individual presentations
-* *No special topic*
-* Technical topic: Modelling randomness
- * [Introduction, *Nature of Code*](http://natureofcode.com/book/introduction/)
+* **Deadline: [[Exploration One]]**
+* Team presentations of [[Exploration One]]
+* Theory topic: Learning and play
+* Introduction to [[Exploration Two]]
+* Studio time for working on [[Exploration Two]]
 
 ### Session 5: 3rd October
 
 * **Thomas Vigild's class from Vallekilde Højskol will be with us**
 * **Deadline: Exploration Two**
-* Special topic: Research creation
-* [Theory topic: Java and passing by value](https://github.com/rillakhaled/cart353Hub/blob/master/S5/Java%20data%20types.pdf)
-* Technical topic: Vectors
- * [Chapter 1: Vectors, *Nature of Code*](http://natureofcode.com/book/chapter-1-vectors/)
+* Theory topic: Gamification
+* Introduction to [[Prototype One]]
+
 
 ### Session 6: 10th October
 
 * **Rilla is away, Enric is in charge**
-* Field trip: [Place des Alts] (http://km3.quartierdesspectacles.com/fr/oeuvre/place-des-alts) 
-* Special topic: Agile software development
-* Additional topic: JSON
-* Technical topic: Forces
- * [Chapter 2: Forces, *Nature of Code*](http://natureofcode.com/book/chapter-2-forces/)
-* Exercise: Make a start on [[Forces]] assignment.
+* Field trip: [Place des Alts](http://km3.quartierdesspectacles.com/fr/oeuvre/place-des-alts) 
+* Studio time for working on [[Prototype One]]
 
 ### Session 7: 17th October
 * **Deadline: Prototype One**
