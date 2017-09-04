@@ -38,7 +38,7 @@ The website for CART 416 is this wiki! It will be our primary means of communica
 
 ### Texts / reading
 
-**There is no single textbook for this course. PDFs of weekly readings will be made available through the class Moodle and Concordia Library’s course reserves system. You are required to compete all of the readings assigned each week before class.**  
+There is no single textbook for this course. PDFs of weekly readings will be made available through Concordia Library’s course reserves system, and will be linked off this wiki, as well as the Moodle. You are required to compete all of the readings assigned each week before class. 
 
 
 ### Learning Activities
@@ -89,8 +89,8 @@ Game development frequently involves a lot of code reuse. Whenever you reuse or 
 
 For further information, please consult: 
 
-* [the library’s page on how to appropriately cite work] (http://library.concordia.ca/help/howto/annotatedbibliog.php)
-* [the university’s plagiarism policy] (http://www.concordia.ca/students/academic-integrity/plagiarism.html)
+* [the library’s page on how to appropriately cite work](http://library.concordia.ca/help/howto/annotatedbibliog.php)
+* [the university’s plagiarism policy](http://www.concordia.ca/students/academic-integrity/plagiarism.html)
 
 
 
