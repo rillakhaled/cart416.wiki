@@ -28,7 +28,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### Session 4: 26th September
 
-* **Deadline: Research evidence + UML diagram**
+* **Deadline: Exploration One**
 * Research evidence individual presentations
 * *No special topic*
 * Technical topic: Modelling randomness
@@ -37,6 +37,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 ### Session 5: 3rd October
 
 * **Thomas Vigild's class from Vallekilde Højskol will be with us**
+* **Deadline: Exploration Two**
 * Special topic: Research creation
 * [Theory topic: Java and passing by value](https://github.com/rillakhaled/cart353Hub/blob/master/S5/Java%20data%20types.pdf)
 * Technical topic: Vectors
@@ -52,18 +53,15 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
  * [Chapter 2: Forces, *Nature of Code*](http://natureofcode.com/book/chapter-2-forces/)
 * Exercise: Make a start on [[Forces]] assignment.
 
-### 20th – 26th FEBRUARY: READING WEEK
-
-### Session 7: 28th February
-* **Deadline: Forces exercise**
+### Session 7: 17th October
 * Special topic: Unit testing and debugging
 * Technical topic: Oscillation
  * [Chapter 3: Oscillation, *Nature of Code*](http://natureofcode.com/book/chapter-3-oscillation/)
 * Heads up about upcoming [[Prototype 1]] assignment
 * Exercise: [[Developing an artist's statement]]
 
-### Session 8: 7th March
-* **Deadline: Prototype 1 + presentation + artist's statement**
+### Session 8: 24th October
+
 * *No special topic*
 * *No technical topic*
 * Prototype 1 individual presentations
