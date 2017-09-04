@@ -42,7 +42,7 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 ### Session 5: 3rd October
 
 * **Thomas Vigild's class from Vallekilde Højskol will be with us**
-* **Deadline: Exploration Two**
+* **Deadline: [[Exploration Two]]**
 * Theory topic: Gamification
 * Introduction to [[Prototype One]]
 
@@ -54,12 +54,8 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 * Studio time for working on [[Prototype One]]
 
 ### Session 7: 17th October
-* **Deadline: Prototype One**
-* Special topic: Unit testing and debugging
-* Technical topic: Oscillation
- * [Chapter 3: Oscillation, *Nature of Code*](http://natureofcode.com/book/chapter-3-oscillation/)
-* Heads up about upcoming [[Prototype 1]] assignment
-* Exercise: [[Developing an artist's statement]]
+* **Deadline: [[Prototype One]]**
+* Theory topic: Health games
 
 ### Session 8: 24th October
 
