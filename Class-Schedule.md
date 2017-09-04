@@ -64,7 +64,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * *No technical topic*
 * Prototype 1 individual presentations
 
-### Session 9: 14th March
+### Session 9: 31st October
 * Remaining prototype 1 presentations
 * Special topic: Software design patterns
 * Special topic: Unit testing and debugging
@@ -73,24 +73,25 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Brainstorming: [[What can we use particle systems for?]]
 * Heads up about upcoming [[Particle systems]] assignment.
 
-### Session 10: 21st March
+### Session 10: 7th November
 * **Deadline: Particle systems exercise**
 * Special topic: Alternative programming paradigms
 * Additional topic: p5.js
 * Technical topic: Genetic Algorithms
  * [Chapter 9: The Evolution of Code, *Nature of Code*](http://natureofcode.com/book/chapter-9-the-evolution-of-code/)
 
-### Session 11: 28th March
+### Session 11: 14th November
 * Technical topic: Neural networks
  * [Chapter 10: Neural Networks, *Nature of Code*](http://natureofcode.com/book/chapter-10-neural-networks/)
 
-### Session 12: 4th April
+### Session 12: 21st November
 * *No special topic*
 * *No technical topic*
 * Project studio time
 
-### Session 13: 11th April
-* **Deadline: Final prototype + presentation + artist's statement**
-* *No special topic*
-* *No technical topic*
+### Session 13: 28th November
+* **Deadline: Final prototype**
 * Final prototype presentations
+
+### 6th December
+* **Deadline: Report**
