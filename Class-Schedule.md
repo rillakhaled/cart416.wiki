@@ -2,10 +2,12 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### Session 1: 5th September
     
-* Introduction
-* Exercise: Pseudo code challenge
-* GitHub (+ establish naming practice for handing in assignments)
-* Exercise: Make a start on [[Concepts | Concepts:-50-Ideas]] assignment.
+* Class overview
+* Introductions
+* Tassos Stevens
+  * Experimenting with impact: Tassos wants to try out a very simple process for focusing and reflecting on impact together with players, around some very simple games.
+  * Scenarios from REMOTE: 
+REMOTE is a piece of game-theatre about humans, algorithms and the politics of an immaterial world. It’s for a sit-down playing audience. It presented last year in Bradford and London to good reception, is about to go on a UK tour, but Tassos made the drastic decision to rewrite it completely. 
 
 ### Session 2: 12th September
 
