@@ -11,13 +11,15 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 
 ### Session 2: 12th September
 
+Readings:
+* Something on prototyping? A recent Gaver paper?
+* Winn, Brian. (2007). The Design, Play, and Experience Framework.
+
+Class time:
 * Process
 * Meet the clients
 * Brainstorming
 
-Readings:
-* Something on prototyping? A recent Gaver paper?
-* Winn, Brian. (2007). The Design, Play, and Experience Framework.
 
 ### Session 3: 19th September
 
