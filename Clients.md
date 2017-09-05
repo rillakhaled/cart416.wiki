@@ -1,6 +1,6 @@
 ## Avery Reub // Affordance Studio
 
-[Affordance Studio](http://affordancestudio.com/) is a serious game and gamification startup founded by design experts and veterans of the video game industry.
+[Affordance Studio](http://affordancestudio.com/) is a Montreal-based serious game and gamification startup founded by design experts and veterans of the video game industry.
 
 ## Maggie Dupuis // LEARN 
 
