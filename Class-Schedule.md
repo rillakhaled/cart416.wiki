@@ -75,7 +75,7 @@ REMOTE is a piece of game-theatre about humans, algorithms and the politics of a
 * Team presentations of [[Prototype Two]]
 
 ### Session 11: 14th November
-* *No theory topic*
+* Theory topic: Testing
 * Project studio time
 
 ### Session 12: 21st November
