@@ -55,7 +55,9 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 ### Session 7: 24th October
 * Readings: TBA
 * **Deadline: [[Prototype One]]**
+* Team presentations of [[Prototype One]]
 * Theory topic: Health games
+* Introduction to [[Prototype Two]]
 
 ### Session 8: 31st October
 * Readings: TBA
@@ -69,6 +71,9 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 * **Deadline: [[Prototype Two]]**
 * Team presentations of [[Prototype Two]]
+* Introduction to [[Final Prototype]]
+* Project studio time
+
 
 ### Session 11: 21st November
 * Theory topic: Testing
