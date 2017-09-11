@@ -39,7 +39,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### Session 5: 10th October
 * Field trip: [Place des Alts](http://km3.quartierdesspectacles.com/fr/oeuvre/place-des-alts) 
-* Studio time for working on [[Exploration One]]
+* Studio time for working on [[Exploration Two]]
 
 *Rilla is away, Enric is in charge*
 
