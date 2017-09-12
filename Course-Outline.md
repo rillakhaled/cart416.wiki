@@ -112,7 +112,7 @@ Note that in order to use any of these labs or the equipment associated with the
 
 I get a lot of email (and you do too, no doubt.) Should you need to email me, in order for me to be able to quickly respond to you and also find our emails should I need to refer to them in the future, please use the following format for the subject line: Class name + subject description. 
 
-For example, “CART 353: Not able to hand in Assignment 3 due to my laptop being stolen.” 
+For example, “CART 416: Not able to hand in Prototype One due to hard drive crash.” 
 
 
 ### What grades mean in a DCART context
