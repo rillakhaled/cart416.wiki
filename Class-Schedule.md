@@ -3,7 +3,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 ### Session 1: 12th September
     
 * [[Course Outline]]
-* [Theory topic: Foundations](https://github.com/rillakhaled/cart416/blob/master/Slides/L1.pdf)
+* Theory topic: [Foundations](https://github.com/rillakhaled/cart416/blob/master/Slides/L1.pdf)
 * Meet the clients
   * [Naj Mahani introduction](https://github.com/rillakhaled/cart416/blob/master/Slides/Naj%20Mahani%20Introduction.pdf)
   * Maggie Dupuis and Avery Reub
@@ -15,7 +15,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Readings:
    * Winograd, Terry. [Reflective Conversation with Materials: An interview with Donald Schon by John Bennett](http://reserves.concordia.ca/ares/ares.dll/plink?138E9839)
    * Winn, Brian. (2007). [The Design, Play, and Experience Framework.](http://reserves.concordia.ca/ares/ares.dll/plink?143B5CF0)
-* Theory topic: Process
+* Theory topic: [Process](https://github.com/rillakhaled/cart416/blob/master/Slides/L2.pdf)
 * Exercise: [[What do we initially need to know from our clients?]]
 * Exercise: 
   * Find the games in the related problem space.
