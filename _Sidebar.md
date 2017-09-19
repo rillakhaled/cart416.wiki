@@ -1,0 +1,5 @@
+[[Home]]
+[[Assignments and project]]
+[[Class Schedule]]
+[[Course Outline]]
+[[Resources]]
