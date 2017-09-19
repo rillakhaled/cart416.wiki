@@ -1,6 +1,6 @@
 [[Home]]   
 [[Course Outline]]  
-[[Class Schedule]] 
+[[Class Schedule]]  
 [[Assignments and project]]  
 [[Clients]]  
 [[Resources]]  
