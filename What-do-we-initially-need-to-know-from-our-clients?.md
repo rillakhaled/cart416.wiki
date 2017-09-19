@@ -1,1 +1,29 @@
-Other than everything.
+Other than everything. 
+
+- Platform (tech, distribution)
+- Current teaching methods for topic
+- Target audience  (age range, experience, game literacy
+- How the game will be used (FB, class
+- Values to communicate
+- What are the goals with the experience 
+- Time constraints, class use
+- Expectation realistic
+- Background knowledge to understand game
+- Tone
+- What do client want the students to learn
+- Safety concerns - constraints
+- Play session durations
+- Milestones for the dev process
+- Difficulty levels
+- Talk to physiotherapists, experts
+- Dialogue with teachers about how to engage
+- Will there be a teacher mode?
+- Real life application, level of fidelity
+- Data: collection, ethics, access to data for participants
+- Moderation - Content policies
+- Customization how adaptable the game must be
+- When can the players access the game?
+- Does it involve practice? 
+- Accessibility: how to include and what are the priorities, UI considerations
+- Single - multiplayer?
+- Learning curves for content and gameplay
