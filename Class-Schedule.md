@@ -16,6 +16,10 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
    * Winograd, Terry. [Reflective Conversation with Materials: An interview with Donald Schon by John Bennett](http://reserves.concordia.ca/ares/ares.dll/plink?138E9839)
    * Winn, Brian. (2007). [The Design, Play, and Experience Framework.](http://reserves.concordia.ca/ares/ares.dll/plink?143B5CF0)
 * Theory topic: Process
+* Exercise: What do we need to know from the clients?
+* Exercise: 
+  * Find the games in the related problem space.
+  * Make sure you deliver to Enric a **refined list of what you would like him to discuss with the client**.
 * Introduction to [[Exploration One]]
 
 
