@@ -5,6 +5,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Class overview
 * Theory topic: Foundations
 * Meet the clients
+  * [Naj Mahani introduction](https://github.com/rillakhaled/cart416/blob/master/Slides/Naj%20Mahani%20Introduction.pdf)
 * Team forming
 
 ### Session 2: 19th September
