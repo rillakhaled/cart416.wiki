@@ -64,12 +64,12 @@ In a typical week, class sessions will consist of the following:
 | | Dates| Weight |
 | ------------- |-------------| -----:|
 | **Project** | | |
-| Exploration 1 | 03.10 | 5% |
-| Exploration 2 | 17.10 | 5% |
-| Prototype 1 | 24.10 | 5% |
-| Prototype 2 | 14.11 | 15% |
-| Final prototype | 05.12 | 30% |
-| Report | 12.12 | 10% |
+| [[Exploration One]] | 03.10 | 5% |
+| [[Exploration Two]] | 17.10 | 5% |
+| [[Prototype One]] | 24.10 | 5% |
+| [[Prototype Two]] | 14.11 | 15% |
+| [[Final Prototype]] | 05.12 | 30% |
+| [[Report]] | 12.12 | 10% |
 | Client and project manager assessment | | 10% |
 | **Participation** | | 20% |
 
