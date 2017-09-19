@@ -2,7 +2,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### Session 1: 12th September
     
-* Class overview
+* [[Course Outline]]
 * [Theory topic: Foundations](https://github.com/rillakhaled/cart416/blob/master/Slides/L1.pdf)
 * Meet the clients
   * [Naj Mahani introduction]
