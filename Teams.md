@@ -16,19 +16,19 @@
 * Alexander Charette
 * Fedor Protkov
 * Isabelle Charette
-* Ludovic
+* Ludovic Bernier-Hardy
 * Maelle Morin
 * Melina Lopez-Racine
 
 ### IIED
-Joshua Murphy
-Vincent Gagnon
-Simon Albert-Boudreault
-Anthony Dupont
+* Joshua Murphy
+* Vincent Gagnon
+* Simon Albert-Boudreault
+* Anthony Dupont
 
 ### Exergame
-Cody Gaudet
-Tavis Johnson-Dorman
-Patrick Vasile
-Pandora Alcorn
-Steven Sych
+* Cody Gaudet
+* Tavis Johnson-Dorman
+* Patrick Vasile
+* Pandora Alcorn
+* Steven Sych
