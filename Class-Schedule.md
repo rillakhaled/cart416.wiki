@@ -5,7 +5,10 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Class overview
 * [Theory topic: Foundations](https://github.com/rillakhaled/cart416/blob/master/Slides/L1.pdf)
 * Meet the clients
-  * [Naj Mahani introduction](https://github.com/rillakhaled/cart416/blob/master/Slides/Naj%20Mahani%20Introduction.pdf)
+  * [Naj Mahani introduction]
+(https://github.com/rillakhaled/cart416/blob/master/Slides/Naj%20Mahani%20Introduction.pdf)
+  * Maggie Dupuis and Avery Reub
+  * [IIED](https://www.iied.org/)
 * Team forming
 
 ### Session 2: 19th September
