@@ -9,7 +9,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 (https://github.com/rillakhaled/cart416/blob/master/Slides/Naj%20Mahani%20Introduction.pdf)
   * Maggie Dupuis and Avery Reub
   * [IIED](https://www.iied.org/)
-* Team forming
+* Forming [[Teams]]
 
 ### Session 2: 19th September
 
