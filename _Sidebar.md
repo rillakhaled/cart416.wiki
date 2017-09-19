@@ -2,4 +2,5 @@
 [[Assignments and project]]  
 [[Class Schedule]]  
 [[Course Outline]]  
+[[Clients]]  
 [[Resources]]  
