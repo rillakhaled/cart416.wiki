@@ -87,8 +87,8 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Project studio time
 
 ### Session 13: 5th December
-* **Deadline: Final prototype**
-* Final prototype presentations
+* **Deadline: [[Final Prototype]]**
+* [[Final Prototype]] presentations
 
 ### 12th December
 * **Deadline: Report**
