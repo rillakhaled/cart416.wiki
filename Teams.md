@@ -1,24 +1,24 @@
 ### Learning team I
-Sarah Fay Girard
-Lianne Maritzer
-Fadel Ragheb
-Richard Mondoux
-Charlotte Rothsching
+* Sarah Fay Girard
+* Lianne Maritzer
+* Fadel Ragheb
+* Richard Mondoux
+* Charlotte Rothsching
 
 ### Learning team II
-Alexander Kozina
-Mirlande Germain
-Laura Hirsh 
-Thomas Bell
-Massimo Nuzzi
+* Alexander Kozina
+* Mirlande Germain
+* Laura Hirsh 
+* Thomas Bell
+* Massimo Nuzzi
 
 ### Learning/educational team III
-Alexander 
-Fedor
-Isabelle
-Ludovic
-Maelle 
-Melina
+* Alexander Charette
+* Fedor Protkov
+* Isabelle Charette
+* Ludovic
+* Maelle Morin
+* Melina Lopez-Racine
 
 ### IIED
 Joshua Murphy
