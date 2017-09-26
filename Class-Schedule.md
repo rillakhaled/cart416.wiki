@@ -30,8 +30,8 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
   * Bogost, Ian. (2007). [Chapter 1: Procedural Rhetoric.](http://reserves.concordia.ca/ares/ares.dll/plink?143B436C) In Persuasive Games. Read pp. 28 - 64. Pp 1 - 28 are optional.
 * Theory topic: Persuasive play
 * Playing
-  * Republia Times
-  * LayOff
+  * [Republia Times](http://dukope.com/play.php?g=trt)
+  * [LayOff](http://tiltfactor.org/play-layoff/play.html)
 * Studio time for working on [[Exploration One]]
 
 ### Session 4: 3rd October
