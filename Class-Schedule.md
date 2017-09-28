@@ -35,7 +35,6 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Studio time for working on [[Exploration One]]
 
 ### Session 4: 3rd October
-* Readings: TBA
 * **Deadline: [[Exploration One]]**
 * Team presentations of [[Exploration One]]
 * Avery Reub + GameStorm workshop
