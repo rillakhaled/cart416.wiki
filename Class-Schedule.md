@@ -39,7 +39,6 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Team presentations of [[Exploration One]]
 * Avery Reub + GameStorm workshop
 * Introduction to [[Exploration Two]]
-* Studio time for working on [[Exploration Two]]
 
 *Thomas Vigild's class from Vallekilde Højskol will be with us*
 
