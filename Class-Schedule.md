@@ -43,7 +43,8 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 *Thomas Vigild's class from Vallekilde Højskol will be with us*
 
 ### Session 5: 10th October
-* Field trip: [Place des Alts](http://km3.quartierdesspectacles.com/fr/oeuvre/place-des-alts) 
+* Field trip: [Place des Alts](http://km3.quartierdesspectacles.com/fr/oeuvre/place-des-alts). Everyone is to meet at Place des Arts at 2 pm. Enric will be there in my place. Please bring headphones and a phone. The meeting point is on the corner of Jeanne Mance and Saint Catherine. You will see this delightful structure next to a red cube at the top of the stairs: https://www.instagram.com/p/BYuThFwn-pW
+
 * Studio time for working on [[Exploration Two]]
 
 *Rilla is away, Enric is in charge*
