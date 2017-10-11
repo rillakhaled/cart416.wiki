@@ -51,7 +51,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### Session 6: 17th October
 
-* Readings: TBA
+* Readings: Deterding, Sebastian, Dixon, Dan, Khaled, Rilla, and Nacke, Lennart. (2011). From game design elements to gamefulness: defining "gamification".
 * **Deadline: [[Exploration Two]]**
 * Team presentations of [[Exploration Two]]
 * Theory topic: Gamification
