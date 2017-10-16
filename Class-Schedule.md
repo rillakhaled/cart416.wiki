@@ -44,7 +44,6 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### Session 5: 10th October
 * Field trip: [Place des Alts](http://km3.quartierdesspectacles.com/fr/oeuvre/place-des-alts). Everyone is to meet at Place des Arts at 2 pm. Enric will be there in my place. Please bring headphones and a phone. The meeting point is on the corner of Jeanne Mance and Saint Catherine. You will see this delightful structure next to a red cube at the top of the stairs: https://www.instagram.com/p/BYuThFwn-pW
-
 * Studio time for working on [[Exploration Two]]
 
 *Rilla is away, Enric is in charge*
@@ -68,27 +67,28 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 ### Session 8: 31st October
 * **Deadline: [[Prototype One]]**
 * Team presentations of [[Prototype One]]
-
+* Introduction to [[Prototype Two]]
+* Studio time for [[Prototype Two]]
 
 ### Session 9: 7th November
 * Theory topic: UI Design
-* Project studio time
+* Studio time for [[Prototype Two]]
 
 ### Session 10: 14th November
 
 * **Deadline: [[Prototype Two]]**
 * Team presentations of [[Prototype Two]]
 * Introduction to [[Final Prototype]]
-* Project studio time
+* Studio time
 
 
 ### Session 11: 21st November
 * Theory topic: Testing
-* Project studio time
+* Studio time
 
 ### Session 12: 28th November
 * *No theory topic*
-* Project studio time
+* Studio time
 
 ### Session 13: 5th December
 * **Deadline: [[Final Prototype]]**
