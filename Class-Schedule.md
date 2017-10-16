@@ -60,19 +60,18 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 
 ### Session 7: 24th October
-* Readings: TBA
-* **Deadline: [[Prototype One]]**
-* Team presentations of [[Prototype One]]
-* Theory topic: Health games
-* Introduction to [[Prototype Two]]
+* Readings:
+* Theory topic: Ethics
+* Studio time for working on [[Prototype One]]
 
 ### Session 8: 31st October
-* Readings: TBA
-* Theory topic: Ethics
+* **Deadline: [[Prototype One]]**
+* Team presentations of [[Prototype One]]
+* Theory topic: UI Design
 
 ### Session 9: 7th November
 * Readings: TBA
-* Theory topic: UI Design
+* Theory topic: Health games
 
 ### Session 10: 14th November
 
