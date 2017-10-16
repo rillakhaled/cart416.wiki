@@ -61,7 +61,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### Session 7: 24th October
 * Readings:
-   * Sicart, M. (2009). [The banality of simulated evil: designing ethical gameplay] (https://0-link-springer-com.mercury.concordia.ca/article/10.1007%2Fs10676-009-9199-5)
+   * Sicart, M. (2009). [The banality of simulated evil: designing ethical gameplay.](https://0-link-springer-com.mercury.concordia.ca/article/10.1007%2Fs10676-009-9199-5)
 * Theory topic: Ethics
 * Studio time for working on [[Prototype One]]
 
