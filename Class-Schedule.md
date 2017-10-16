@@ -67,11 +67,11 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 ### Session 8: 31st October
 * **Deadline: [[Prototype One]]**
 * Team presentations of [[Prototype One]]
-* Theory topic: UI Design
+
 
 ### Session 9: 7th November
-* Readings: TBA
-* Theory topic: Health games
+* Theory topic: UI Design
+* Project studio time
 
 ### Session 10: 14th November
 
