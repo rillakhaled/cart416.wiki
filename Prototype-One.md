@@ -27,7 +27,7 @@ This assignment is worth 10% of your grade. It will be graded based on the follo
 * Engagement with game design theory. Whether it is clear you are able to use concepts explored in class to inform your design.
 * Evidence of research. There should be clear evidence you have moved beyond the research conducted for the exploration stages and embodied it within your playable prototype. 
 * Evidence of development. The prototype should reflect a clear development, progression and variation of ideas from those presented in the exploration assignments.
-* Evidence of design reflection. Whether you have taken class and client feedback into appropriate consideration in determining forward moves in your design.
+* Evidence of reflection and incorporation of feedback. Whether you have taken class and client feedback into appropriate consideration in determining forward moves in your design.
 
 
 ## Due date and submission form
