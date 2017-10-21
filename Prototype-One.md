@@ -12,9 +12,9 @@ About the game:
 
 In your presentation of the game to the class, you should:
 
-* explain the slice you've decided to implement
-* run a playtest of the prototype with the class, involving one or more of us as playtesters
-* include enough detail that your clients (who will **not** be present) will be able to follow the core gameplay
+* Explain the slice you've decided to implement
+* Run a playtest of the prototype with the class, involving one or more of us as playtesters
+* Include enough detail that your clients (who will **not** be present) will be able to follow the core gameplay
 
 Aim for about 15 minutes in length.
 
