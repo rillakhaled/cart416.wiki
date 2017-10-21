@@ -20,7 +20,7 @@ Aim for about 15 minutes in length.
 
 
 
-%% Grading
+## Grading
 
 This assignment is worth 10% of your grade. It will be graded based on the following criteria:
 
@@ -30,5 +30,7 @@ This assignment is worth 10% of your grade. It will be graded based on the follo
 * Evidence of design reflection. Whether you have taken class and client feedback into appropriate consideration in determining forward moves in your design.
 
 
-%% Due date and form
-This prototype is due on October the 31st.
+## Due date and submission form
+This assignment is due by 1:30PM on Tuesday the 31st of October.
+
+Presentations in class will take place from 1:30pm. As a team, also submit any presentation materials using Moodle. 
