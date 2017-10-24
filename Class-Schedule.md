@@ -53,7 +53,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Readings: 
    * Deterding, Sebastian, Dixon, Dan, Khaled, Rilla, and Nacke, Lennart. (2011). [From game design elements to gamefulness: defining "gamification".](http://0-dx.doi.org.mercury.concordia.ca/%2010.1145/2181037.2181040)
 * **Deadline: [[Exploration Two]]**
-* Theory topic: Gamification
+* Theory topic: [Gamification](https://github.com/rillakhaled/cart416/blob/master/Slides/S6.pdf)
 * Team presentations of [[Exploration Two]]
 * Introduction to [[Prototype One]]
 
