@@ -71,13 +71,14 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Studio time for [[Prototype Two]]
 
 ### Session 9: 7th November
-* Theory topic: UI Design
+* Theory topic: [Game UI](https://github.com/rillakhaled/cart416/blob/master/Slides/S9.pdf)
 * Studio time for [[Prototype Two]]
 
 ### Session 10: 14th November
 
 * **Deadline: [[Prototype Two]]**
 * Team presentations of [[Prototype Two]]
+* Theory topic: UX rules
 * Introduction to [[Final Prototype]]
 * Studio time
 
