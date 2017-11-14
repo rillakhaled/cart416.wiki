@@ -12,3 +12,6 @@ I would like you to write a(n individual) paper of approximately 3000 words in w
 * Game design insights: What design knowledge did this project generate for you? How does it relate to or problematise existing work in the field? 
 
 I will also be taking into consideration paper clarity, structure, and argumentation.
+
+## Due date and submission form
+This report is due by 11:55PM on Tuesday the 12th of November. Submit it via the Moodle.
