@@ -1,4 +1,4 @@
-This prototype is worth 40% of your grade. It will be graded according to the following criteria:
+This prototype is worth 30% of your grade. It will be graded according to the following criteria:
 
 * Whether it has a discernible and cohesive procedural rhetoric / experiential message.
 * How closely it matches client needs.
