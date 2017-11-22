@@ -10,7 +10,7 @@ In your final prototype, I will be assessing your game based on the following cr
 * How it leverages qualities of the digital.
 * Ability to invoke the intended rhetorical / experiential message.
 
-I will be inviting clients to our class on the day the final prototype is due. For this reason, I also want you to prepare a presentation of the game, where you: 
+I also want you to prepare a presentation of the game, where you: 
 
 * Articulate the objectives of the game
 * Specify who the game is for and the context of play
