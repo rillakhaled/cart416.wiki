@@ -8,8 +8,6 @@
 
 ### [[Assignments and project]]
 
-### [[Resources]]
-
 ### [[Teams]]
 
 ### Contact
