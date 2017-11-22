@@ -78,13 +78,13 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 * **Deadline: [[Prototype Two]]**
 * Team presentations of [[Prototype Two]]
-* Theory topic: UX rules
 * Introduction to [[Final Prototype]]
 * Studio time
 
 
 ### Session 11: 21st November
 * Theory topic: Testing
+* Theory topic: [UX Rules](https://github.com/rillakhaled/cart416/blob/master/Slides/S11.pdf)
 * Studio time
 
 ### Session 12: 28th November
