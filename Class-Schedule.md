@@ -84,7 +84,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 
 ### Session 11: 21st November
-* Theory topic: Morgan Kennedy on Usability Testing
+* Theory topic: Morgan Kennedy on [[Usability Testing]]
 * Theory topic: [UX Rules](https://github.com/rillakhaled/cart416/blob/master/Slides/S11.pdf)
 * Studio time
 
