@@ -13,6 +13,8 @@ I would like you to write a(n individual) paper of approximately 3000 words in w
 
 I will also be taking into consideration paper clarity, structure, and argumentation.
 
+*** NB: if you experienced any issues with other team members that I should know about (i.e. lack of contribution), let me know in this report. ***
+
 ## Grading
 This assignment is worth 10% of your grade. It will be graded based on how well you have addressed the above criteria.
 
